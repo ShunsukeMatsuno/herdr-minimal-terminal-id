@@ -2,14 +2,14 @@
 
 Double-click a Herdr terminal's ID to copy it, then paste it into another agent's prompt.
 
-![Double-clicking t1 on Claude Code's pane, pasting it into Codex as "read t1 and tell me if you agree", and Codex replying](demo.gif)
+![Double-clicking t128 on Claude Code's pane copies host1/t128, which is pasted into Codex as "read host1/t128 and tell me if you agree", and Codex replies](demo.gif)
 
 A single click focuses the pane and leaves your clipboard alone. After a double-click, a checkmark replaces the ID for 0.9 seconds.
 
 | Terminal | Header | Clipboard |
 | --- | --- | --- |
-| Local | `t1` | `t1` |
-| On a machine named `demo` | `t1` | `demo/t1` |
+| Local | `t128` | `t128` |
+| On a machine named `host1` | `t128` | `host1/t128` |
 
 Two machines can have the same short ID. Hover over it to check the full address before copying.
 
