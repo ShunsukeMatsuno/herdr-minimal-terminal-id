@@ -1,8 +1,8 @@
 # Minimal Terminal ID
 
-Double-click the terminal ID in a Herdr pane header to copy its address.
+Double-click a Herdr terminal's ID to copy it, then paste it into another agent's prompt.
 
-![Double-clicking t1 in one pane copies it, then it is pasted into "hc read t1" in another pane](demo.gif)
+![Double-clicking t1 on Claude Code's pane, pasting it into Codex as "read t1 and tell me if you agree", and Codex replying](demo.gif)
 
 A single click focuses the pane and leaves your clipboard alone. After a double-click, a checkmark replaces the ID for 0.9 seconds.
 
