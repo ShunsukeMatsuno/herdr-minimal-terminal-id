@@ -8,8 +8,8 @@ Changes in mods/pane-with-id/main.js add a short terminal ID, a tooltip
 with the full address, double-click copying and a temporary checkmark.
 The mod manifest identifies the cloned header and its source version.
 
-Herdr supplies the icons at runtime. The preview shows Herdr's terminal
-and pane glyphs. The upstream Lucide and Feather notices follow.
+Herdr supplies the icons at runtime. The preview and demo show Herdr's
+terminal and pane glyphs. The upstream Lucide and Feather notices follow.
 
 ISC License
 

@@ -1,8 +1,8 @@
 # Minimal Terminal ID
 
-Double-click the small ID next to the program name in a Herdr pane to copy its full terminal address. Paste it into an agent prompt or an `hc` command.
+Double-click the terminal ID in a Herdr pane header to copy its address.
 
-![Herdr showing t1 beside fish and the tooltip "Double-click to copy demo/t1"](preview.png)
+![Double-clicking t1 in one pane copies it, then it is pasted into "hc read t1" in another pane](demo.gif)
 
 A single click focuses the pane and leaves your clipboard alone. After a double-click, a checkmark replaces the ID for 0.9 seconds.
 
